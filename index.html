@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee Tapper: grow a coffee cart into a whole city</title>
+<meta name="description" content="Coffee Tapper is a free idle game for Android. Tap the cup, hire helpers and open six colourful places. Works offline.">
+<meta property="og:title" content="Coffee Tapper">
+<meta property="og:description" content="Tap the cup, hire helpers and grow a coffee cart into a whole city.">
+<meta property="og:image" content="https://amaniiej.github.io/cafe.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2B1B5A;background:#FFF6E5}
+a{color:#6A22E0}
+a:focus-visible{outline:3px solid #FF7A1A;outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+.hero{background:linear-gradient(#1E9BFF,#C4F0FF);border-bottom:12px solid #5FD068;overflow:hidden}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-end;justify-content:center;padding-top:48px}
+.words{flex:1 1 340px;max-width:500px;padding-bottom:48px;align-self:center}
+h1{font-size:clamp(46px,9vw,76px);line-height:.98;letter-spacing:-.03em;font-weight:900;margin:0 0 18px}
+.words p{font-size:21px;line-height:1.45;margin:0 0 24px}
+.words .soon{display:inline-block;font-size:18px;margin:0;padding:12px 22px;border-radius:32px;background:#2B1B5A;color:#fff;font-weight:800}
+.cup{flex:0 1 300px;width:300px;height:auto;display:block;margin-bottom:-6px}
+h2{font-size:clamp(28px,5vw,38px);line-height:1.1;letter-spacing:-.02em;font-weight:900;margin:56px 0 10px}
+.places{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.places img{display:block;width:100%;height:auto;border-radius:20px;border:5px solid #2B1B5A}
+.places span{display:block;margin-top:8px;font-weight:800;text-align:center}
+.facts{margin:0;padding:0 0 0 22px;max-width:640px}
+.facts li{margin:10px 0}
+footer{margin-top:64px;background:#2B1B5A;color:#fff;padding:28px 0}
+footer p{margin:0}
+footer a{color:#FFC61A}
+@media(max-width:760px){.places{grid-template-columns:repeat(2,1fr)}.words{padding-bottom:8px}}
+@media(prefers-reduced-motion:no-preference){.steam{animation:rise 3s infinite ease-out}.steam:nth-of-type(2){animation-delay:1s}.steam:nth-of-type(3){animation-delay:2s}}
+@keyframes rise{from{transform:translateY(16px);opacity:0}40%{opacity:.8}to{transform:translateY(-22px);opacity:0}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="words">
+    <h1>Coffee Tapper</h1>
+    <p>Tap the cup, hire helpers, and grow one small coffee cart into a whole city.</p>
+    <p class="soon">Coming soon to Google Play</p>
+  </div>
+  <svg class="cup" viewBox="0 0 300 290" role="img" aria-label="A smiling pink coffee cup">
+    <circle class="steam" cx="95" cy="36" r="10" fill="#fff" opacity=".7"/>
+    <circle class="steam" cx="130" cy="26" r="13" fill="#fff" opacity=".7"/>
+    <circle class="steam" cx="165" cy="38" r="9" fill="#fff" opacity=".7"/>
+    <ellipse cx="135" cy="274" rx="128" ry="15" fill="#46B955"/>
+    <ellipse cx="135" cy="268" rx="106" ry="14" fill="#fff"/>
+    <circle cx="238" cy="150" r="34" fill="none" stroke="#D9246A" stroke-width="22"/>
+    <path d="M28 82H242V182Q242 266 170 266H100Q28 266 28 182Z" fill="#FF3D7F"/>
+    <ellipse cx="135" cy="82" rx="107" ry="25" fill="#D9246A"/>
+    <ellipse cx="135" cy="83" rx="93" ry="18" fill="#7A3E1D"/>
+    <path d="M135 94l-11-10a6 6 0 0 1 11-6 6 6 0 0 1 11 6z" fill="#F3E3CF"/>
+    <rect x="44" y="112" width="15" height="84" rx="7.5" fill="#FF9CCB"/>
+    <circle cx="98" cy="166" r="12" fill="#2B1B5A"/><circle cx="102" cy="161" r="4.3" fill="#fff"/>
+    <circle cx="172" cy="166" r="12" fill="#2B1B5A"/><circle cx="176" cy="161" r="4.3" fill="#fff"/>
+    <circle cx="73" cy="192" r="13" fill="#FF9CCB" opacity=".6"/><circle cx="197" cy="192" r="13" fill="#FF9CCB" opacity=".6"/>
+    <path d="M119 184a17 15 0 0 0 32 0" fill="none" stroke="#2B1B5A" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+</div></header>
+<main class="wrap">
+  <h2>Six places to open</h2>
+  <p>Start on the street and work your way up. Every helper you buy changes what you see.</p>
+  <ul class="places">
+    <li><img src="street.jpg" width="540" height="1080" alt="Coffee Street, with a busy cart, a café and passing cars"><span>Coffee Street</span></li>
+    <li><img src="cafe.jpg" width="540" height="1080" loading="lazy" alt="Grand Café, with customers at tables and a cat on the counter"><span>Grand Café</span></li>
+    <li><img src="farm.jpg" width="540" height="1080" loading="lazy" alt="Green Valley, a coffee farm with a windmill and a rainbow"><span>Green Valley</span></li>
+    <li><img src="city.jpg" width="540" height="1080" loading="lazy" alt="Night City, with a tall coffee tower and neon signs"><span>Night City</span></li>
+  </ul>
+  <h2>Good to know</h2>
+  <ul class="facts">
+    <li>Free to play, with nothing to buy for real money.</li>
+    <li>Works offline, and your helpers keep earning while you are away.</li>
+    <li>New orders and a gift every day.</li>
+    <li>No account needed. Your progress stays on your phone.</li>
+    <li>Ads pay for the game. You choose when to watch reward videos, and now and then a short ad appears, never while you are tapping.</li>
+  </ul>
+</main>
+<footer><div class="wrap"><p>© 2026 Lewei<!--PRIVACY--></p></div></footer>
+</body>
+</html>
